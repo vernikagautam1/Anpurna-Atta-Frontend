@@ -1,0 +1,21 @@
+
+/* Products Grid */
+/* Product Section */
+.products-section {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.products-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  color: #5a2d0c;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  padding: 0 4rem;
+}

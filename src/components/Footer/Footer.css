@@ -1,0 +1,191 @@
+:root {
+  --brand-maroon: #8b001d;
+  --brand-brown: #8b4513;
+  --ink: #1f1f1f;
+  --muted: #666;
+  --line: #f0e6d8;
+}
+
+.footer {
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+}
+
+/* CTA bar */
+.footer-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  background: linear-gradient(
+    90deg,
+    rgba(139, 0, 29, 0.08),
+    rgba(139, 69, 19, 0.08)
+  );
+  border-bottom: 1px solid var(--line);
+}
+.footer-cta-text h4 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  color: var(--brand-maroon);
+}
+.footer-cta-text p {
+  margin: 0;
+  color: var(--muted);
+}
+.footer-cta-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--brand-maroon));
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  border: none;
+  box-shadow: 0 8px 18px rgba(139, 0, 29, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+.cta-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(139, 0, 29, 0.25);
+}
+.cta-btn.alt {
+  background: #fff;
+  color: var(--brand-brown);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+.cta-btn.alt:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Main grid */
+.footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 24px;
+  padding: 32px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.footer-icon {
+  width: 28px;
+  height: 28px;
+  color: var(--brand-maroon);
+}
+.footer-title {
+  font-size: 22px;
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--brand-maroon), var(--brand-brown));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.footer-tagline {
+  color: var(--muted);
+  max-width: 520px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.footer-links h5,
+.footer-contact h5 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: var(--brand-brown);
+}
+.footer-links a {
+  color: var(--ink);
+  text-decoration: none;
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.footer-links a:hover {
+  color: var(--brand-maroon);
+  border-color: var(--line);
+}
+
+.footer-contact p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+  color: var(--muted);
+}
+.backtop {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--brand-brown);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+.backtop:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* bottom */
+.footer-bottom {
+  border-top: 1px solid var(--line);
+  text-align: center;
+  padding: 14px;
+  color: var(--muted);
+}
+.footer-certifications {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  padding: 0px 0px 0px 35px;
+}
+
+.fssai-logo {
+  height: 100px; /* adjust size as per design */
+  object-fit: contain;
+}
+.iso-logo {
+  height: 100px; /* match with FSSAI size */
+  object-fit: contain;
+}
+/* responsive */
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .footer-cta {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+  .footer-links,
+  .footer-contact {
+    margin-top: 4px;
+  }
+}
